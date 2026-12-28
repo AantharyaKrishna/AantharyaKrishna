@@ -1,0 +1,86 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000" height="180"
+     viewBox="0 0 1000 180">
+
+  <title>Beyond the Code</title>
+  <desc>Basketball, Bharatanatyam and dance, ICLC community involvement, and Taal Beats public relations chair.</desc>
+
+  <rect width="1000" height="180"
+        rx="10" fill="#191E28"/>
+
+  <g stroke="#A3AEC5" stroke-width="2"
+     fill="none" stroke-linecap="round"
+     stroke-linejoin="round">
+
+    <!-- Basketball -->
+    <g transform="translate(93,25)">
+      <circle cx="32" cy="32" r="23"/>
+      <path d="M9 32h46 M32 9v46
+               M16 15Q47 32 16 49
+               M48 15Q17 32 48 49"/>
+    </g>
+
+    <!-- Bharatanatyam -->
+    <g transform="translate(343,25)">
+      <circle cx="32" cy="11" r="5"/>
+      <path d="M32 17v19
+               M32 23L18 27 7 17
+               M32 23l14 4 11-10
+               M32 36L14 44l7 13
+               M32 36l18 8-7 13
+               M21 57h-9
+               M43 57h9
+               M25 34h14
+               M24 37l8 12 8-12"/>
+    </g>
+
+    <!-- ICLC Community -->
+    <g transform="translate(593,25)">
+      <circle cx="32" cy="17" r="7"/>
+      <circle cx="12" cy="26" r="5"/>
+      <circle cx="52" cy="26" r="5"/>
+      <path d="M19 49V38
+               Q19 27 32 27
+               Q45 27 45 38v11Z
+               M5 45V37Q5 30 14 32
+               M59 45V37Q59 30 50 32"/>
+    </g>
+
+    <!-- Taal Beats PR -->
+    <g transform="translate(843,25)">
+      <path d="M10 24h13L46 12v38
+               L23 38H10Z
+               M20 38l5 15h10l-6-12
+               M53 22l6-4
+               M54 32h8
+               M53 42l6 4
+               M23 24v14"/>
+    </g>
+
+  </g>
+
+  <g font-family="Arial, Helvetica, sans-serif"
+     text-anchor="middle">
+
+    <g font-size="20" font-weight="bold"
+       fill="#D8DEEA">
+
+      <text x="125" y="116">Basketball</text>
+      <text x="375" y="116">Bharatanatyam</text>
+      <text x="625" y="116">ICLC</text>
+      <text x="875" y="116">Taal Beats</text>
+
+    </g>
+
+    <g font-size="15" fill="#99A6BC">
+
+      <text x="125" y="142">Sport</text>
+      <text x="375" y="142">Dance</text>
+      <text x="625" y="142">Community</text>
+      <text x="875" y="142">PR Chair</text>
+
+    </g>
+
+  </g>
+</svg>
