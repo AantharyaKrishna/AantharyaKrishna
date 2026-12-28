@@ -1,8 +1,8 @@
 
 <img src="./header.svg" width="100%" alt="Aantharya Krishna — Computational Data Sciences at Penn State University"/>
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-45536C?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
-[![Email](https://img.shields.io/badge/EMAIL-343E51?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-45536C?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aantharyakrishna)
+[![Email](https://img.shields.io/badge/EMAIL-343E51?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aantharyakrishna@gmail.com)
 
 ---
 
